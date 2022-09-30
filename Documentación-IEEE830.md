@@ -76,6 +76,8 @@ Debido a que la aplicación está desarrollada para ser compatible con cualquier
  
 La seguridad de la aplicación web será controlada por niveles de acceso según los permisos de usuario que han sido definidos por la empresa, por lo tanto al iniciar la aplicación se pedirá que ingrese un usuario y su respectiva contraseña.
 
+Diego ---
+
 ## Suposiciones y Dependencias.
 
 Se cuenta con un sistema y herramientas basados en WAMP (Windows, Apache, MySQL y Python), a futuro se pueden sumar herramientas, pero las mencionadas son imprescindibles.
