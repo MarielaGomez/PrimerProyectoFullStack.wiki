@@ -42,7 +42,7 @@ YAN
   
 ### RNF1. Lenguaje de programación.
  
-La aplicación web se desarrollará en el lenguaje de programación Javascript, con su parte de backend en Python (orientado a objetos).
+La aplicación web se desarrollará con HTML, CSS y en el lenguaje de programación Javascript, con su parte de backend en Python (orientado a objetos).
 
 ### RNF2. Base de datos.
  
