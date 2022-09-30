@@ -1,4 +1,4 @@
-Caracteristicas de equipo destinado para prácticas:
+## Caracteristicas de equipo destinado para prácticas
 
 dirección ip fija clase A: 190.96.112.66
 
