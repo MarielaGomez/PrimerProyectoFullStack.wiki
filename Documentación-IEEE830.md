@@ -36,3 +36,43 @@ El sistema está enfocado a la facilidad de uso tanto para empleados como para e
 
 ### Restricciones. 
 Una limitación a considerar es la falta de servidores físicos en el lugar ya que optamos por alojar la base de datos en un servidor virtual, debido a la necesitad de poder acceder al sistema desde cualquier navegador y dispositivo disponible.
+
+YAN
+## Requerimientos no funcionales.
+  
+### RNF1. Lenguaje de programación.
+ 
+La aplicación web se desarrollará en el lenguaje de programación Javascript, con su parte de backend en Python (orientado a objetos).
+
+### RNF2. Base de datos.
+ 
+La aplicación web será desarrollada para que interactúe con un motor de base de datos. Utilizaremos MySQL.
+  
+### RNF3. Restricciones de funcionamiento.
+ 
+Para el acceso al sistema se contempla tres tipos de usuarios:
+ 
+* El administrador de la aplicación web, que tendrá acceso a todas las funcionalidades.
+* Los instructores y profesionales de los centros de entrenamiento, que tendrán acceso a algunas funcionalidades de administración de la aplicación.
+* Los usuarios, que sólo tendrán acceso limitado al sistema según las indicaciones del administrador.
+ 
+### RNF4. Requisitos de rendimiento.
+ 
+La aplicación web desarrollada está diseñada para trabajar con varios usuarios simultáneamente.
+Se estima que la cantidad de registros en la base de datos llegue a cientos, sin embargo, debido a la posibilidad de expansión de la empresa, la base de datos podría llevar a almacenar miles de registros.
+   
+### RNF5. Requisitos de diseño.
+ 
+El diseño y desarrollo de esta aplicación será en función del navegador web que se utilice para visualizarla, ya sea desde una computadora o desde un dispositivo móvil o tablet. 
+
+Por parte de la empresa no existen políticas o estándares que limiten el diseño de la aplicación.
+
+### Atributos del sistema.
+La aplicación web ejecutará todas sus funciones correctamente, ya que esto está garantizado en la programación de su funcionamiento, por lo tanto todos los registros y procesos se realizarán sin errores.
+ 
+El mantenimiento de la aplicación se le puede realizar en períodos de 6 meses o anualmente para verificar su correcto funcionamiento, y si la empresa lo requiere se adicionará nuevas funcionalidades.
+ 
+Debido a que la aplicación está desarrollada para ser compatible con cualquier navegador web, podrá ser desplegada en cualquier computadora con un navegador web instalado que cumpla con los requisitos mínimos.
+ 
+La seguridad de la aplicación web será controlada por niveles de acceso según los permisos de usuario que han sido definidos por la empresa, por lo tanto al iniciar la aplicación se pedirá que ingrese un usuario y su respectiva contraseña.
+
