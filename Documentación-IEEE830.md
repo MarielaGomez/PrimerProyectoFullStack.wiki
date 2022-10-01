@@ -1,3 +1,45 @@
+
+
+##  Introducción al desarrollo de la creación del producto de Software **App Salud-Fit**
+
+* Propósito
+
+Por medio de este documento detallamos los requerimientos
+que abordará el sistema de administración de clientes y
+proveedores de la consultora Tendencias Digitales.
+
+Todos los requerimientos que se presentan a continuación son los
+resultados de la recolección de información y procesos que se llevaron a cabo en
+la consultora  y definieron el plan de acción para la creación del desarrollo del producto digital de software.
+
+* Ámbito del sistema
+
+El sistema será definido como App Salud Fit- 
+Proporcionará un manejo más eficiente sobre la información de los clientes y proveedores con los que trabaja el negocio. En cuanto a los clientes, se tendrá un registro de sus planes y en cuanto a los proveedores se tendrá un registro sobre los servicios que ofrecen.
+Por medio del sistema de aplicación se automatizará el proceso de ventas y compras.
+El principal beneficio que nos da el desarrollo y la implementación este sistema es acceso a información y almacenada en una base de datos con una estructura de diseño que se ajusta a las necesidades de negocio. También se evitará la duplicación, pérdida, o manipulación no autorizada de la información. El sistema será desarrollado como una aplicación de escritorio y movil, para cumplir con el objetivo de la automatización de las operaciones (compras, ventas, control de clientes y captación de clientes) El desarrollo se lo realizará en tres capas.
+
+* Equipo  involucrado
+
+Gerente General:  Gustavo Ramirez
+Responsabilidad: Administra el negocio y toma de las decisiones que afectaran directamente al rendimiento de la empresa
+
+* Equipo Desarrollador
+
+Nombres y Apellidos: 
+1. Mattio Bruno Andrés 
+2. Becker Joel 
+3. Gomez Yesica Mariana
+4. Gímenez Diego Fabian
+5. Ceballos Elias 
+6. Gómez Bárbara
+7. Diaz Yandira
+8. Reyna Agustin
+9. Mariela Gómez - Scrum Master 
+
+* Responsabilidad: Realizar el desarrollo y la implementación del sistema automatizado que permita la administración de clientes y proveedores, así como los procesos de registro, captación de clientes, recolección de datos, suscripción, compra y venta. 
+
+
 ## Definiciones
 * ERS. Especificación de requerimientos de software. 
 * IEEE. Instituto de Ingeniería Eléctrica y Electrónica. 
