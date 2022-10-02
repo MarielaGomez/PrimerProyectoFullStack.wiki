@@ -178,3 +178,27 @@ Eliminar cliente. A través de esta función, el usuario del sistema
 podrá eliminar los registros de clientes si así lo requiere.
 
 
+RF2. Administrar proveedores.
+
+Para llevar a cabo esta función el sistema debe cumplir con lo siguiente: 
+_Crear Proveedor: mediate un formulario se ingresarán los datos que corresponden con la información de un nuevo proveedor. 
+_Consultar proveedor: por medio de esta función se podrán ver los proveedores con los que trabaja la empresa, que ya han sido registrados en el sistema y se podrá acceder a todos o a cada uno según la necesidad del usuario del sistema.
+_Modificar proveedor: esta función permite al usuario del sistema actualizar la información de los proveedores registrados.
+_Eliminar proveedor: a través de esta función, el usuario del sistema podrá eliminar los registros de proveedores si así lo requiere.
+
+
+RF3. Administrar las ventas que se realizan en la empresa.
+
+Para llevar a cabo con esta función se debe considerar que el sistema permita:
+_Generar venta: esta función se llevará a cabo cada vez que el usuario del sistema requiera registrar una venta.
+_Consultar venta: por medio de esta función el usuario del sistema tiene acceso a todas las ventas que han sido realizadas, en caso de que requiera consultar un registro específico, el usuario ingresará el código correspondiente al registro que quiere encontrar. 
+
+
+RF4. Administrar las compras que son realizadas por la empresa 
+
+Para lograr esta función, el sistema tiene que: 
+_Generar compra: esta función se llevará a cabo cada vez que la empresa realice una compra a sus proveedores.
+_Consultar compra: por medio de esta función el usuario del sistema tiene acceso a todas las compras que han sido realizadas por la empresa, en caso de que requiera consultar un registro específico, el usuario ingresará el código correspondiente al registro que quiere encontrar.
+
+
+
