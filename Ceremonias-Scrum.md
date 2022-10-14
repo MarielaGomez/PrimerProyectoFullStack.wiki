@@ -8,3 +8,6 @@ Puesta en común sobre tareas a realizar, y formas de trabajo en conjunto
 
 ### 29/09
 Continuación de ideas y seguimiento de lo mencionado en la reunión anterior
+
+### 14/10
+Puesta en común de Sprint 1, división de tareas, intercambio de opiniones y coordinación de tiempos e ideas. 
