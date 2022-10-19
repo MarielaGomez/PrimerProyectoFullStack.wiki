@@ -11,3 +11,6 @@ Continuación de ideas y seguimiento de lo mencionado en la reunión anterior
 
 ### 14/10
 Puesta en común de Sprint 1, división de tareas, intercambio de opiniones y coordinación de tiempos e ideas. 
+
+### 18/10
+Puesta en común de Sprint 1, intercambio pruebas de ejecución del proyecto, avances con estructura, estilos y modelos de base de datos. 
