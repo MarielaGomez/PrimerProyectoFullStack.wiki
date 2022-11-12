@@ -29,13 +29,12 @@ Responsabilidad: Administra el negocio y toma de las decisiones que afectaran di
 Nombres y Apellidos: 
 1. Mattio Bruno Andrés 
 2. Becker Joel 
-3. Gomez Yesica Mariana
-4. Gímenez Diego Fabian
-5. Ceballos Elias 
-6. Gómez Bárbara
-7. Diaz Yandira
-8. Reyna Agustin
-9. Mariela Gómez - Scrum Master 
+3. Gímenez Diego Fabian
+4. Ceballos Elias 
+5. Diaz Yandira
+6. Reyna Agustin
+7. Ana Lucia
+8. Mariela Gómez - Scrum Master 
 
 * Responsabilidad: Realizar el desarrollo y la implementación del sistema automatizado que permita la administración de clientes y proveedores, así como los procesos de registro, captación de clientes, recolección de datos, suscripción, compra y venta. 
 
