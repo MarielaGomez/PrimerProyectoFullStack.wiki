@@ -14,3 +14,9 @@ Puesta en común de Sprint 1, división de tareas, intercambio de opiniones y co
 
 ### 18/10
 Puesta en común de Sprint 1, intercambio pruebas de ejecución del proyecto, avances con estructura, estilos y modelos de base de datos. 
+
+### 25/10
+Puesta en común de Sprint 1, intercambio pruebas de ejecución del proyecto, avances con estructura, estilos y modelos de base de datos. 
+
+### 05/11
+Puesta en común de Sprint 2, intercambio pruebas de ejecución del proyecto, avances, rama main, mvc, puesta en común base de datos (físico/lógico)
